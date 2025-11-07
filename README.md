@@ -1,0 +1,1 @@
+# ministudy-01-chatgpt-in-news
